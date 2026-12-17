@@ -1,8 +1,12 @@
 # 习惯勇者 · Habit RPG Board
 
+## [🎮 在线试玩 / Live Demo](https://treebro-lin.github.io/habit-rpg-board/)
+
 把每日习惯变成像素 RPG 任务。完成一项习惯就能获得经验和 5 枚金币，每积累 100 XP 升一级。用金币买光剑、法师帽或护盾，给勇者换装。
 
 Turn daily habits into pixel RPG quests. Each check-in earns XP and 5 coins. Level up every 100 XP and spend coins on a light sword, wizard hat, or shield.
+
+![桌面端 · Level 2 hero with a light sword, daily quests, equipment shop and 30-day heatmap](docs/desktop.png)
 
 ## 玩法 · How to play
 
@@ -10,11 +14,9 @@ Turn daily habits into pixel RPG quests. Each check-in earns XP and 5 coins. Lev
 
 Start with exercise, reading, focused work, and sleep. Select **新增习惯** to add a custom quest and set its XP. Quests reset at local midnight. Toggle **显示示例** to hide sample days on the 30-day heatmap. Samples never affect rewards or streaks.
 
-## 截图 · Screenshots
-
-待补充桌面端和移动端截图。请使用演示存档，避免公开个人习惯。
-
-Desktop and mobile screenshots coming soon. Use demo data to keep personal habits private.
+<p align="center">
+  <img src="docs/mobile.png" width="300" alt="手机端 · Mobile dashboard with a Level 2 hero wearing a wizard hat">
+</p>
 
 ## 本地运行 · Run locally
 
@@ -32,6 +34,10 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 The interface is in Simplified Chinese. Progress stays in your browser’s `localStorage`. Each origin has a separate save. Clearing site data erases that save.
 
-## 许可 · License
+## 开发与许可 · Credits & License
+
+本项目由 OpenAI Codex（GPT-6.2 Sol + GPT-6.3 Astra Persistent Mode）实战构建，勇者、装备和夜景由 `$imagegen` 生成。
+
+Built with OpenAI Codex (GPT-6.2 Sol + GPT-6.3 Astra Persistent Mode). The hero, equipment, and night landscape were created with `$imagegen`.
 
 [MIT License](LICENSE) © 2026 TreeBro-Lin
